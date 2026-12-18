@@ -1,15 +1,8 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-18T17:01:26.129Z",
+  "updatedAt": "2026-12-18T17:31:06.677Z",
   "missions": [
-    {
-      "mission": "Unknown Payload",
-      "launch": "Dec 18 2026 17:10:00 UTC",
-      "name": "Unknown Payload",
-      "tle1": "1 70233U 26288A   26352.72138889  .00000000  00000-0  00000-0 0  9995",
-      "tle2": "2 70233 141.9989 195.1545 0168843 120.0764 352.5074 14.19959007    09"
-    },
     {
       "mission": "Amazon Leo",
       "launch": "Dec 19 2026 08:53:00 UTC",
@@ -37,6 +30,13 @@
       "name": "Starlink Group 31-3 (Starship Flight 16)",
       "tle1": "1 70236U 26291A   26354.89370370  .00000000  00000-0  00000-0 0  9995",
       "tle2": "2 70236  30.5170 183.7147 0013420 057.5107 150.5742 16.01584507    03"
+    },
+    {
+      "mission": "Unknown Payload",
+      "launch": null,
+      "name": "Unknown Payload",
+      "tle1": "1 70233U 26288A   26352.72138889  .00000000  00000-0  00000-0 0  9995",
+      "tle2": "2 70233 141.9989 195.1545 0168843 120.0764 352.5074 14.19959007    09"
     },
     {
       "mission": "USSF-491",
