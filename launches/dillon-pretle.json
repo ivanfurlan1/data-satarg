@@ -1,7 +1,7 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-18T18:01:07.408Z",
+  "updatedAt": "2026-12-18T18:30:59.444Z",
   "missions": [
     {
       "mission": "Amazon Leo",
@@ -35,8 +35,8 @@
       "mission": "Unknown Payload",
       "launch": null,
       "name": "Unknown Payload",
-      "tle1": "1 70233U 26288A   26352.72138889  .00000000  00000-0  00000-0 0  9995",
-      "tle2": "2 70233 141.9989 195.1545 0168843 120.0764 352.5074 14.19959007    09"
+      "tle1": "1 70233U 26288A   26352.72277778  .00000000  00000-0  00000-0 0  9996",
+      "tle2": "2 70233 141.9989 195.6559 0168843 120.0764 352.5074 14.19959007    09"
     },
     {
       "mission": "USSF-491",
