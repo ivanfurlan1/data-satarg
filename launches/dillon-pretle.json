@@ -1,7 +1,7 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-21T02:31:05.294Z",
+  "updatedAt": "2026-12-21T03:01:10.519Z",
   "missions": [
     {
       "mission": "Starlink Group 31-3",
@@ -46,14 +46,14 @@
       "tle2": "2 70239  70.0010 108.3987 0008968 185.0507 153.1261 16.05929789    09"
     },
     {
-      "mission": "SatNet LEO Group TBD?",
+      "mission": "SatNet LEO Group 32",
       "launch": null,
       "name": "SatNet LEO Group 32 PO",
       "tle1": "1 70235U 26290A   26355.04206019  .00000000  00000-0  00000-0 0  9999",
       "tle2": "2 70235  49.9500 050.7203 0426427 163.5059 019.9763 14.93507199    00"
     },
     {
-      "mission": "SatNet LEO Group TBD?",
+      "mission": "SatNet LEO Group 32",
       "launch": null,
       "name": "SatNet LEO Group 32",
       "tle1": "1 70235U 26290A   26355.07182870  .00000000  00000-0  00000-0 0  9990",
