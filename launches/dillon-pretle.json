@@ -1,7 +1,7 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-21T20:31:05.114Z",
+  "updatedAt": "2026-12-21T21:01:05.373Z",
   "missions": [
     {
       "mission": "Starlink Group 31-3",
@@ -44,13 +44,6 @@
       "name": "Starlink Group 15-21",
       "tle1": "1 70240U 26295A   26357.87171296  .00000000  00000-0  00000-0 0  9991",
       "tle2": "2 70240  70.0010 108.3987 0008968 185.0507 153.1261 16.05929789    01"
-    },
-    {
-      "mission": "IRIDE 1",
-      "launch": "Dec 26 2026 09:44:25 UTC",
-      "name": "IRIDE 1",
-      "tle1": "1 70241U 26297A   26360.43149306  .00000000  00000-0  00000-0 0  9997",
-      "tle2": "2 70241  48.9504 185.1131 0013041 165.0293 330.1809 15.05317629    04"
     },
     {
       "mission": "CentiSpace-1 Group 07-01 & 02",
