@@ -1,22 +1,8 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-21T00:31:00.549Z",
+  "updatedAt": "2026-12-21T01:01:00.282Z",
   "missions": [
-    {
-      "mission": "SatNet LEO Group TBD?",
-      "launch": "Dec 21 2026 00:40:00 UTC",
-      "name": "SatNet LEO Group TBD? PO",
-      "tle1": "1 70235U 26290A   26355.03789352  .00000000  00000-0  00000-0 0  9994",
-      "tle2": "2 70235  49.9500 049.2162 0426427 163.5059 019.9763 14.93507199    07"
-    },
-    {
-      "mission": "SatNet LEO Group TBD?",
-      "launch": "Dec 21 2026 00:40:00 UTC",
-      "name": "SatNet LEO Group TBD?",
-      "tle1": "1 70235U 26290A   26355.06766204  .00000000  00000-0  00000-0 0  9998",
-      "tle2": "2 70235  49.9453 049.0603 0046021 162.4830 181.1906 14.12520274    06"
-    },
     {
       "mission": "Starlink Group 31-3",
       "launch": "Dec 21 2026 21:00:00 UTC",
@@ -58,6 +44,20 @@
       "name": "Starlink Group 15-21",
       "tle1": "1 70239U 26296A   26357.87171296  .00000000  00000-0  00000-0 0  9990",
       "tle2": "2 70239  70.0010 108.3987 0008968 185.0507 153.1261 16.05929789    09"
+    },
+    {
+      "mission": "SatNet LEO Group TBD?",
+      "launch": null,
+      "name": "SatNet LEO Group 32 PO",
+      "tle1": "1 70235U 26290A   26355.04206019  .00000000  00000-0  00000-0 0  9999",
+      "tle2": "2 70235  49.9500 050.7203 0426427 163.5059 019.9763 14.93507199    00"
+    },
+    {
+      "mission": "SatNet LEO Group TBD?",
+      "launch": null,
+      "name": "SatNet LEO Group 32",
+      "tle1": "1 70235U 26290A   26355.07182870  .00000000  00000-0  00000-0 0  9990",
+      "tle2": "2 70235  49.9453 050.5644 0046021 162.4830 181.1905 14.12520275    08"
     },
     {
       "mission": "Amazon Leo",
