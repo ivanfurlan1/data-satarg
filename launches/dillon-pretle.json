@@ -1,7 +1,7 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-22T01:01:09.920Z",
+  "updatedAt": "2026-12-22T01:30:58.123Z",
   "missions": [
     {
       "mission": "Metop-SG B1",
@@ -42,8 +42,8 @@
       "mission": "Starlink Group 31-3",
       "launch": null,
       "name": "Starlink Group 31-3 (Starship Flight 16)",
-      "tle1": "1 70237U 26292A   26355.90269676  .00000000  00000-0  00000-0 0  9996",
-      "tle2": "2 70237  30.5170 187.9468 0013420 057.5107 150.5742 16.01584507    06"
+      "tle1": "1 70237U 26292A   26355.90339120  .00000000  00000-0  00000-0 0  9998",
+      "tle2": "2 70237  30.5170 188.1974 0013420 057.5107 150.5742 16.01584507    01"
     },
     {
       "mission": "CentiSpace-1 Group 07-01 & 02",
