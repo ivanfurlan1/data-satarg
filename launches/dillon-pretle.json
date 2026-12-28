@@ -1,7 +1,7 @@
 {
   "source": "Dillon Space Page",
   "sourceUrl": "https://dillonsspacepage.com/pretle",
-  "updatedAt": "2026-12-28T15:30:57.824Z",
+  "updatedAt": "2026-12-28T16:00:53.514Z",
   "missions": [
     {
       "mission": "USSF-494",
@@ -21,8 +21,8 @@
       "mission": "IRIDE 1",
       "launch": null,
       "name": "IRIDE 1",
-      "tle1": "1 70243U 26300A   26362.43149306  .00000000  00000-0  00000-0 0  9996",
-      "tle2": "2 70243  48.9504 187.0844 0013041 165.0293 330.1809 15.05317629    08"
+      "tle1": "1 70243U 26300A   26362.43172454  .00000000  00000-0  00000-0 0  9996",
+      "tle2": "2 70243  48.9503 187.1246 0020764 303.3501 191.5297 14.84715375    09"
     },
     {
       "mission": "The Fast And The Curious",
